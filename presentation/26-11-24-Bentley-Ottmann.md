@@ -1,4 +1,4 @@
-28.11.2026
+24.11.2026
 Lennart Blumenthal
 
 # Bentley-Ottmann
@@ -23,3 +23,6 @@ However, despite this simple theoretic explanation the implementation of the dat
 3. Handling cases where 3 or more lines intersect in the same point get tricky.
 4. Vertical line segments, may cause problems. 
 5. I am not aware of any floating point implementation, which does not break in edge cases. Instead one needs fractions of large integers (usually $(max\_coordinate)^4$), requireing int128 or even big-int implementations in c++.
+
+![image](figures/26-11-24-blackboard.jpg)
+
