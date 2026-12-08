@@ -37,7 +37,7 @@
 ## Math
  - [ ] burnsides lemma
  
- - [ ] linear recurrences
+ - [x] linear recurrences
  1. how to find on paper + berlecamp massey 
  2. how to evaluate (matrix exponentiation / polynom magic)
  
@@ -53,7 +53,7 @@
     - [x] 'combinatorial species'
  
  - [ ] numeric integration
- - [ ] polynom interpolation
+ - [x] polynom interpolation
  
  
  ## Datastructure 
@@ -61,7 +61,7 @@
  
  - [ ] simpler data structures (replace treap by map + pointer / linked list) [Lennart]
 
- - [ ] persistance / undo
+ - [x] persistance / undo
     - segtree
     - union find (likeley no full persistance)
     - (treap)
@@ -90,7 +90,7 @@
 ## Geometry
  - [x] don't do geometry (hard problems that look easy)
  - [x] picks theorem
- - [ ] bentley oddman
+ - [x] bentley oddman
  - [ ] minkowski sum
  - [ ] voronoi & delauni triangulierung
  
